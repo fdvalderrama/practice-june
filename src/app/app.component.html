@@ -1,0 +1,11 @@
+@if (isLogged()) {
+    <div class="h-screen w-full flex items-start justify-start">
+        <app-menu/>
+        <div class="flex-1">
+            <router-outlet/>
+        </div>
+    </div>
+}@else{
+    <router-outlet />
+}
+
